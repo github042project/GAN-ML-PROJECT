@@ -1,0 +1,17 @@
+{
+  "source": "illustrative",
+  "epochs": [
+    { "epoch": 1, "generator": 1.42, "discriminator": 0.58 },
+    { "epoch": 2, "generator": 1.31, "discriminator": 0.63 },
+    { "epoch": 3, "generator": 1.24, "discriminator": 0.69 },
+    { "epoch": 4, "generator": 1.18, "discriminator": 0.72 },
+    { "epoch": 5, "generator": 1.12, "discriminator": 0.76 },
+    { "epoch": 6, "generator": 1.09, "discriminator": 0.73 },
+    { "epoch": 7, "generator": 1.02, "discriminator": 0.78 },
+    { "epoch": 8, "generator": 0.98, "discriminator": 0.75 },
+    { "epoch": 9, "generator": 0.94, "discriminator": 0.79 },
+    { "epoch": 10, "generator": 0.91, "discriminator": 0.77 },
+    { "epoch": 11, "generator": 0.88, "discriminator": 0.8 },
+    { "epoch": 12, "generator": 0.86, "discriminator": 0.78 }
+  ]
+}
